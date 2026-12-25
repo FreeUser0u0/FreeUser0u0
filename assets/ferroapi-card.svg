@@ -3,13 +3,13 @@
   <desc id="ferroapi-card-desc">Featured project: FerroAPI, a fast, local-first Windows API workbench with a desktop GUI, headless CLI, and read-only MCP server.</desc>
   <defs>
     <linearGradient id="card-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#121726"/>
+      <stop offset="0" stop-color="#111826"/>
       <stop offset="1" stop-color="#0B0E17"/>
     </linearGradient>
     <linearGradient id="card-border" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7AA2F7" stop-opacity="0.5"/>
-      <stop offset="0.55" stop-color="#2A3350" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#E58A4E" stop-opacity="0.5"/>
+      <stop offset="0" stop-color="#7AA2F7" stop-opacity="0.38"/>
+      <stop offset="0.55" stop-color="#26314B" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#E58A4E" stop-opacity="0.38"/>
     </linearGradient>
     <linearGradient id="card-accent" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#7AA2F7"/>
@@ -18,39 +18,34 @@
   </defs>
 
   <rect x="1" y="1" width="878" height="218" rx="20" fill="url(#card-bg)" stroke="url(#card-border)" stroke-width="1.5"/>
-  <rect x="28" y="40" width="4" height="140" rx="2" fill="url(#card-accent)"/>
+  <rect x="28" y="38" width="4" height="144" rx="2" fill="url(#card-accent)"/>
 
-  <rect x="56" y="78" width="64" height="64" rx="16" fill="#161B2B" stroke="#2A3350" stroke-width="1.5"/>
+  <rect x="56" y="78" width="64" height="64" rx="16" fill="#151C2C" stroke="#26314B" stroke-width="1.5"/>
   <path d="M78 94V126M78 94H100M78 110H94" fill="none" stroke="#7AA2F7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="103" cy="127" r="4" fill="#E58A4E"/>
 
-  <text x="144" y="52" fill="#7AA2F7" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="2.4">FEATURED PROJECT</text>
-  <text x="144" y="94" fill="#F7F3EE" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">FerroAPI</text>
+  <text x="144" y="82" fill="#F7F3EE" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.6">FerroAPI</text>
 
-  <rect x="322" y="66" width="76" height="28" rx="14" fill="#161B2B" stroke="#2A3350" stroke-width="1.25"/>
-  <text x="360" y="84.5" text-anchor="middle" fill="#E58A4E" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700">v0.1.0</text>
+  <rect x="314" y="54" width="74" height="27" rx="13.5" fill="#151C2C" stroke="#26314B" stroke-width="1.25"/>
+  <text x="351" y="71.8" text-anchor="middle" fill="#E58A4E" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700">v0.1.0</text>
 
-  <text x="144" y="126" fill="#C0CAF5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5">Fast, local-first API workbench for Windows.</text>
-  <text x="144" y="149" fill="#8B93B0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5">Desktop GUI · Headless CLI · Read-only MCP server</text>
+  <text x="144" y="114" fill="#C0CAF5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5">Fast, local-first API workbench for Windows.</text>
+  <text x="144" y="137" fill="#8B93B0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5">Desktop GUI · Headless CLI · Read-only MCP server</text>
 
   <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#C0CAF5">
-    <rect x="144" y="169" width="58" height="24" rx="12" fill="#161B2B" stroke="#2A3350" stroke-width="1"/>
-    <circle cx="157" cy="181" r="2.5" fill="#E58A4E"/>
-    <text x="165" y="185">Rust</text>
+    <rect x="144" y="155" width="48" height="24" rx="12" fill="#151C2C" stroke="#26314B" stroke-width="1"/>
+    <text x="156" y="171">Rust</text>
 
-    <rect x="210" y="169" width="76" height="24" rx="12" fill="#161B2B" stroke="#2A3350" stroke-width="1"/>
-    <circle cx="223" cy="181" r="2.5" fill="#7AA2F7"/>
-    <text x="231" y="185">Tauri 2</text>
+    <rect x="200" y="155" width="62" height="24" rx="12" fill="#151C2C" stroke="#26314B" stroke-width="1"/>
+    <text x="212" y="171">Tauri 2</text>
 
-    <rect x="294" y="169" width="90" height="24" rx="12" fill="#161B2B" stroke="#2A3350" stroke-width="1"/>
-    <circle cx="307" cy="181" r="2.5" fill="#7DCFFF"/>
-    <text x="315" y="185">TypeScript</text>
+    <rect x="270" y="155" width="82" height="24" rx="12" fill="#151C2C" stroke="#26314B" stroke-width="1"/>
+    <text x="282" y="171">TypeScript</text>
 
-    <rect x="392" y="169" width="86" height="24" rx="12" fill="#161B2B" stroke="#2A3350" stroke-width="1"/>
-    <circle cx="405" cy="181" r="2.5" fill="#7AA2F7"/>
-    <text x="413" y="185">Windows</text>
+    <rect x="360" y="155" width="74" height="24" rx="12" fill="#151C2C" stroke="#26314B" stroke-width="1"/>
+    <text x="372" y="171">Windows</text>
   </g>
 
-  <rect x="706" y="92" width="146" height="36" rx="18" fill="#12182A" stroke="#2A3350" stroke-width="1.25"/>
-  <text x="779" y="115" text-anchor="middle" fill="#7AA2F7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">View repository →</text>
+  <rect x="704" y="92" width="148" height="36" rx="18" fill="#141B2B" stroke="#2B3853" stroke-width="1.25"/>
+  <text x="778" y="115" text-anchor="middle" fill="#7AA2F7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600">View repository</text>
 </svg>

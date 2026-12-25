@@ -3,21 +3,30 @@
   <desc id="fc-desc">FerroAPI — fast, local-first API workbench for Windows. Desktop GUI, headless CLI, and read-only MCP server. Built with Rust, Tauri 2, and TypeScript.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#131E32"/>
-      <stop offset="0.55" stop-color="#0F1726"/>
-      <stop offset="1" stop-color="#0A0F19"/>
+      <stop offset="0" stop-color="#1B1A1E"/>
+      <stop offset="0.55" stop-color="#111114"/>
+      <stop offset="1" stop-color="#08080A"/>
     </linearGradient>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#7AA2F7" stop-opacity="0.55"/>
-      <stop offset="0.5" stop-color="#2B3D5B"/>
-      <stop offset="1" stop-color="#E58A4E" stop-opacity="0.5"/>
+      <stop offset="0" stop-color="#F6B283" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#3D2B21"/>
+      <stop offset="1" stop-color="#E58A4E" stop-opacity="0.55"/>
     </linearGradient>
-    <linearGradient id="icon-bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#182942"/>
-      <stop offset="1" stop-color="#101B2E"/>
+    <linearGradient id="cta" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F6B283"/>
+      <stop offset="1" stop-color="#E58A4E"/>
+    </linearGradient>
+    <radialGradient id="app-glow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#E58A4E" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E58A4E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="app-copper" x1="30%" y1="12%" x2="72%" y2="88%">
+      <stop offset="0%" stop-color="#F6B283"/>
+      <stop offset="48%" stop-color="#E58A4E"/>
+      <stop offset="100%" stop-color="#C9652F"/>
     </linearGradient>
     <filter id="win-shadow" x="-20%" y="-20%" width="140%" height="150%">
-      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#02050B" flood-opacity="0.55"/>
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.55"/>
     </filter>
     <clipPath id="win-clip">
       <rect x="434" y="32" width="410" height="336" rx="14"/>
@@ -26,116 +35,120 @@
 
   <rect x="1" y="1" width="878" height="398" rx="23" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.5"/>
 
-  <!-- Brand mark and wordmark -->
-  <rect x="38" y="34" width="48" height="48" rx="13" fill="url(#icon-bg)" stroke="#2A4168" stroke-width="1.25"/>
-  <path d="M54.5 46v24M54.5 46h16.5M54.5 58h12" fill="none" stroke="#7AA2F7" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="73.2" cy="70.5" r="3" fill="#E58A4E"/>
+  <!-- App icon, wordmark and version chip -->
+  <g transform="translate(38 34) scale(0.046875)">
+    <rect width="1024" height="1024" rx="224" fill="#18191E"/>
+    <circle cx="512" cy="512" r="388" fill="url(#app-glow)"/>
+    <rect x="66" y="66" width="892" height="892" rx="178" fill="none" stroke="#E58A4E" stroke-opacity="0.16" stroke-width="8"/>
+    <path d="M512 206 L779 360 V668 L512 822 L245 668 V360 Z" fill="none" stroke="url(#app-copper)" stroke-width="54" stroke-linejoin="round"/>
+    <path d="M574 288 L404 554 H502 L452 740 L620 474 H522 Z" fill="url(#app-copper)" stroke="#E58A4E" stroke-width="10" stroke-linejoin="round"/>
+  </g>
 
-  <text x="100" y="70" fill="#F4F1EA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="35" font-weight="700" letter-spacing="-0.8">FerroAPI</text>
-  <rect x="258" y="46" width="64" height="24" rx="12" fill="#2B211C" stroke="#654431" stroke-width="1"/>
-  <text x="290" y="62.3" text-anchor="middle" fill="#F0A36D" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.2">v0.1.0</text>
+  <text x="100" y="70" fill="#F7F2EA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="35" font-weight="700" letter-spacing="-0.8">FerroAPI</text>
+  <rect x="258" y="46" width="64" height="24" rx="12" fill="#2A1B12" stroke="#6B4229" stroke-width="1"/>
+  <text x="290" y="62.3" text-anchor="middle" fill="#F6B283" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.2">v0.1.0</text>
 
   <!-- Tagline -->
-  <text x="38" y="127" fill="#F4F1EA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600">Fast, local-first API workbench</text>
-  <text x="38" y="150" fill="#C6CEE2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="500">for Windows.</text>
+  <text x="38" y="127" fill="#F7F2EA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600">Fast, local-first API workbench</text>
+  <text x="38" y="150" fill="#D8D0C5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="500">for Windows.</text>
 
   <!-- Capabilities -->
-  <g fill="none" stroke="#7AA2F7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="#E58A4E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
     <rect x="38.5" y="178" width="19" height="15.6" rx="2.4"/>
     <line x1="38.5" y1="182.8" x2="57.5" y2="182.8"/>
     <path d="M40.5 213l5.4 4.4-5.4 4.4"/>
     <line x1="49" y1="221.8" x2="57" y2="221.8"/>
     <rect x="38.5" y="241.5" width="19" height="6.6" rx="1.7"/>
     <rect x="38.5" y="250.7" width="19" height="6.6" rx="1.7"/>
-    <circle cx="42.4" cy="244.8" r="0.95" fill="#7AA2F7" stroke="none"/>
-    <circle cx="42.4" cy="254" r="0.95" fill="#7AA2F7" stroke="none"/>
+    <circle cx="42.4" cy="244.8" r="0.95" fill="#E58A4E" stroke="none"/>
+    <circle cx="42.4" cy="254" r="0.95" fill="#E58A4E" stroke="none"/>
     <line x1="47" y1="244.8" x2="53.8" y2="244.8"/>
     <line x1="47" y1="254" x2="53.8" y2="254"/>
   </g>
-  <g fill="#DCE3F2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600">
+  <g fill="#EAE3D9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600">
     <text x="68" y="191">Desktop GUI</text>
     <text x="68" y="223">Headless CLI</text>
     <text x="68" y="255">Read-only MCP server</text>
   </g>
 
   <!-- Stack chips -->
-  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#B8C4DB">
-    <rect x="38" y="283" width="54" height="26" rx="13" fill="#0D1626" stroke="#22344F" stroke-width="1"/>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#D8D0C5">
+    <rect x="38" y="283" width="54" height="26" rx="13" fill="#141418" stroke="#332C28" stroke-width="1"/>
     <text x="65" y="300.2" text-anchor="middle">Rust</text>
-    <rect x="98" y="283" width="70" height="26" rx="13" fill="#0D1626" stroke="#22344F" stroke-width="1"/>
+    <rect x="98" y="283" width="70" height="26" rx="13" fill="#141418" stroke="#332C28" stroke-width="1"/>
     <text x="133" y="300.2" text-anchor="middle">Tauri 2</text>
-    <rect x="174" y="283" width="88" height="26" rx="13" fill="#0D1626" stroke="#22344F" stroke-width="1"/>
+    <rect x="174" y="283" width="88" height="26" rx="13" fill="#141418" stroke="#332C28" stroke-width="1"/>
     <text x="218" y="300.2" text-anchor="middle">TypeScript</text>
   </g>
 
   <!-- Primary action -->
-  <rect x="38" y="329" width="184" height="42" rx="11" fill="#7AA2F7"/>
-  <text x="56" y="355.2" fill="#08101C" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700">View repository</text>
-  <g fill="none" stroke="#08101C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="38" y="329" width="184" height="42" rx="11" fill="url(#cta)"/>
+  <text x="56" y="355.2" fill="#1A0E07" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700">View repository</text>
+  <g fill="none" stroke="#1A0E07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <line x1="181" y1="350" x2="198" y2="350"/>
     <polyline points="193,345.5 198,350 193,354.5"/>
   </g>
 
   <!-- Workbench preview -->
   <g filter="url(#win-shadow)">
-    <rect x="434" y="32" width="410" height="336" rx="14" fill="#080D16"/>
+    <rect x="434" y="32" width="410" height="336" rx="14" fill="#09090B"/>
   </g>
   <g clip-path="url(#win-clip)">
-    <rect x="434" y="32" width="410" height="34" fill="#0F1727"/>
-    <rect x="434" y="66" width="94" height="302" fill="#0A111D"/>
-    <line x1="528" y1="66" x2="528" y2="368" stroke="#17253B" stroke-width="1"/>
-    <line x1="434" y1="66" x2="844" y2="66" stroke="#1A2940" stroke-width="1"/>
+    <rect x="434" y="32" width="410" height="34" fill="#17161A"/>
+    <rect x="434" y="66" width="94" height="302" fill="#0E0D10"/>
+    <line x1="528" y1="66" x2="528" y2="368" stroke="#252329" stroke-width="1"/>
+    <line x1="434" y1="66" x2="844" y2="66" stroke="#252329" stroke-width="1"/>
   </g>
-  <rect x="434.5" y="32.5" width="409" height="335" rx="13.5" fill="none" stroke="#263A58" stroke-width="1.2"/>
+  <rect x="434.5" y="32.5" width="409" height="335" rx="13.5" fill="none" stroke="#332C28" stroke-width="1.2"/>
 
   <!-- Window chrome -->
-  <circle cx="452" cy="49" r="3.3" fill="#31435F"/>
-  <circle cx="466" cy="49" r="3.3" fill="#31435F"/>
-  <circle cx="480" cy="49" r="3.3" fill="#C9824D"/>
-  <text x="639" y="53" text-anchor="middle" fill="#8290AD" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" letter-spacing="0.3">FerroAPI</text>
+  <circle cx="452" cy="49" r="3.3" fill="#3A353A"/>
+  <circle cx="466" cy="49" r="3.3" fill="#3A353A"/>
+  <circle cx="480" cy="49" r="3.3" fill="#E58A4E"/>
+  <text x="639" y="53" text-anchor="middle" fill="#9C958B" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" letter-spacing="0.3">FerroAPI</text>
 
   <!-- Sidebar request list -->
-  <text x="448" y="87" fill="#7585A4" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.3" font-weight="700" letter-spacing="1.1">REQUESTS</text>
-  <rect x="441" y="96" width="80" height="23" rx="7" fill="#7AA2F7" fill-opacity="0.12"/>
+  <text x="448" y="87" fill="#8E887F" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.3" font-weight="700" letter-spacing="1.1">REQUESTS</text>
+  <rect x="441" y="96" width="80" height="23" rx="7" fill="#E58A4E" fill-opacity="0.12"/>
 
   <g font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" font-weight="700" text-anchor="middle">
-    <rect x="447" y="100" width="34" height="15" rx="4" fill="#7AA2F7" fill-opacity="0.2"/>
-    <text x="464" y="111.2" fill="#A9C3FB">GET</text>
-    <rect x="488" y="106.5" width="26" height="4" rx="2" fill="#3A5178"/>
+    <rect x="447" y="100" width="34" height="15" rx="4" fill="#E58A4E" fill-opacity="0.2"/>
+    <text x="464" y="111.2" fill="#F6B283">GET</text>
+    <rect x="488" y="106.5" width="26" height="4" rx="2" fill="#5A4030"/>
 
     <rect x="447" y="125" width="38" height="15" rx="4" fill="#E58A4E" fill-opacity="0.1"/>
     <text x="466" y="136.2" fill="#D59362">POST</text>
-    <rect x="492" y="131.5" width="22" height="4" rx="2" fill="#23344E"/>
+    <rect x="492" y="131.5" width="22" height="4" rx="2" fill="#3A2D27"/>
 
-    <rect x="447" y="151" width="34" height="15" rx="4" fill="#0F192A" stroke="#1E2E47" stroke-width="1"/>
-    <text x="464" y="162.2" fill="#8290AC">GET</text>
-    <rect x="488" y="157.5" width="26" height="4" rx="2" fill="#1E2D46"/>
+    <rect x="447" y="151" width="34" height="15" rx="4" fill="#141418" stroke="#332C28" stroke-width="1"/>
+    <text x="464" y="162.2" fill="#9C958B">GET</text>
+    <rect x="488" y="157.5" width="26" height="4" rx="2" fill="#332C28"/>
 
-    <rect x="447" y="177" width="34" height="15" rx="4" fill="#0F192A" stroke="#1E2E47" stroke-width="1"/>
-    <text x="464" y="188.2" fill="#8290AC">PUT</text>
-    <rect x="488" y="183.5" width="26" height="4" rx="2" fill="#1E2D46"/>
+    <rect x="447" y="177" width="34" height="15" rx="4" fill="#141418" stroke="#332C28" stroke-width="1"/>
+    <text x="464" y="188.2" fill="#9C958B">PUT</text>
+    <rect x="488" y="183.5" width="26" height="4" rx="2" fill="#332C28"/>
   </g>
 
   <circle cx="449.5" cy="344" r="2.4" fill="#E58A4E"/>
-  <text x="457" y="347.2" fill="#7A89A6" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" font-weight="600" letter-spacing="0.7">LOCAL-FIRST</text>
+  <text x="457" y="347.2" fill="#8E887F" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" font-weight="600" letter-spacing="0.7">LOCAL-FIRST</text>
 
   <!-- Request bar -->
-  <rect x="542" y="82" width="230" height="30" rx="7" fill="#0B1322" stroke="#1F2F4A" stroke-width="1"/>
-  <rect x="548" y="88" width="32" height="18" rx="4" fill="#7AA2F7" fill-opacity="0.16"/>
-  <text x="564" y="100.4" text-anchor="middle" fill="#A9C3FB" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700">GET</text>
-  <text x="587" y="100.8" fill="#A9B6CF" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.7">https://api.example.com/health</text>
-  <rect x="780" y="82" width="50" height="30" rx="7" fill="#7AA2F7"/>
-  <text x="805" y="101.2" text-anchor="middle" fill="#08101C" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700">Send</text>
+  <rect x="542" y="82" width="230" height="30" rx="7" fill="#141418" stroke="#3A2D27" stroke-width="1"/>
+  <rect x="548" y="88" width="32" height="18" rx="4" fill="#E58A4E" fill-opacity="0.16"/>
+  <text x="564" y="100.4" text-anchor="middle" fill="#F6B283" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700">GET</text>
+  <text x="587" y="100.8" fill="#D8D0C5" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.7">https://api.example.com/health</text>
+  <rect x="780" y="82" width="50" height="30" rx="7" fill="url(#cta)"/>
+  <text x="805" y="101.2" text-anchor="middle" fill="#1A0E07" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700">Send</text>
 
   <!-- Response header -->
-  <text x="542" y="136" fill="#DCE3F2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700">Response</text>
-  <rect x="604" y="124" width="52" height="18" rx="9" fill="#7AA2F7" fill-opacity="0.12" stroke="#7AA2F7" stroke-opacity="0.38" stroke-width="1"/>
-  <text x="630" y="136.3" text-anchor="middle" fill="#A9C3FB" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700">200 OK</text>
-  <text x="830" y="136" text-anchor="end" fill="#7585A4" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8">JSON</text>
+  <text x="542" y="136" fill="#F7F2EA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700">Response</text>
+  <rect x="604" y="124" width="52" height="18" rx="9" fill="#2A1B12" stroke="#6B4229" stroke-width="1"/>
+  <text x="630" y="136.3" text-anchor="middle" fill="#F6B283" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700">200 OK</text>
+  <text x="830" y="136" text-anchor="end" fill="#8E887F" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8">JSON</text>
 
   <!-- Response body -->
-  <rect x="542" y="150" width="288" height="204" rx="8" fill="#070C15" stroke="#152238" stroke-width="1"/>
-  <g font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" fill="#4F607F" text-anchor="end">
+  <rect x="542" y="150" width="288" height="204" rx="8" fill="#09090B" stroke="#332C28" stroke-width="1"/>
+  <g font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" fill="#6B625B" text-anchor="end">
     <text x="558" y="177">1</text>
     <text x="558" y="198">2</text>
     <text x="558" y="219">3</text>
@@ -145,13 +158,13 @@
     <text x="558" y="303">7</text>
     <text x="558" y="324">8</text>
   </g>
-  <g font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#7D8BA8">
+  <g font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#9C958B">
     <text x="570" y="177">{</text>
-    <text x="583" y="198"><tspan fill="#8DB3FF">"status"</tspan><tspan>: </tspan><tspan fill="#E7A97A">"ok"</tspan><tspan>,</tspan></text>
-    <text x="583" y="219"><tspan fill="#8DB3FF">"data"</tspan><tspan>: {</tspan></text>
-    <text x="596" y="240"><tspan fill="#8DB3FF">"id"</tspan><tspan>: </tspan><tspan fill="#F4F1EA">1</tspan><tspan>,</tspan></text>
-    <text x="596" y="261"><tspan fill="#8DB3FF">"name"</tspan><tspan>: </tspan><tspan fill="#E7A97A">"example"</tspan><tspan>,</tspan></text>
-    <text x="596" y="282"><tspan fill="#8DB3FF">"tags"</tspan><tspan>: []</tspan></text>
+    <text x="583" y="198"><tspan fill="#E58A4E">"status"</tspan><tspan>: </tspan><tspan fill="#F7F2EA">"ok"</tspan><tspan>,</tspan></text>
+    <text x="583" y="219"><tspan fill="#E58A4E">"data"</tspan><tspan>: {</tspan></text>
+    <text x="596" y="240"><tspan fill="#E58A4E">"id"</tspan><tspan>: </tspan><tspan fill="#F7F2EA">1</tspan><tspan>,</tspan></text>
+    <text x="596" y="261"><tspan fill="#E58A4E">"name"</tspan><tspan>: </tspan><tspan fill="#F7F2EA">"example"</tspan><tspan>,</tspan></text>
+    <text x="596" y="282"><tspan fill="#E58A4E">"tags"</tspan><tspan>: []</tspan></text>
     <text x="583" y="303">}</text>
     <text x="570" y="324">}</text>
   </g>
